@@ -1,0 +1,8 @@
+chromadb
+tokenizers<1
+feedparser
+requests
+python-dotenv
+google-genai
+trafilatura
+streamlit
